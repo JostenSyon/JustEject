@@ -22,7 +22,7 @@ Requires macOS 13 or later. Built with the latest SDK and optimized for macOS 27
 
 ## Install
 
-1. Download `JustEject-1.0.dmg` from the [Releases](../../releases) page
+1. Download `JustEject-1.1.dmg` from the [Releases](../../releases) page
 2. Open the DMG and drag JustEject into Applications
 3. Launch it: the ⏏ icon appears in the menu bar
 
@@ -67,7 +67,7 @@ Richiede macOS 13 o successivo. Realizzata con gli strumenti più recenti e otti
 
 ## Installazione
 
-1. Scarica `JustEject-1.0.dmg` dalla pagina [Releases](../../releases)
+1. Scarica `JustEject-1.1.dmg` dalla pagina [Releases](../../releases)
 2. Apri il DMG e trascina JustEject in Applicazioni
 3. Avviala: compare l'icona ⏏ nella barra dei menu
 
